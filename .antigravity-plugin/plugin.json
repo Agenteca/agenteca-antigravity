@@ -1,0 +1,27 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "agenteca",
+  "displayName": "Agenteca",
+  "version": "0.1.0",
+  "description": "Search, inspect, install and update AI agent packages (skills, agents, commands, hooks, MCP servers) from the Agenteca catalog. Every change is shown as a plan before anything is written.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Find a skill that reviews pull requests",
+    "Show what the pdf package contains before I install it",
+    "Which agent packages are installed in this project?"
+  ],
+  "author": {
+    "name": "Agenteca",
+    "url": "https://agenteca.org"
+  },
+  "homepage": "https://github.com/Agenteca/agenteca-antigravity",
+  "repository": "https://github.com/Agenteca/agenteca-antigravity",
+  "license": "Apache-2.0",
+  "keywords": [
+    "agents",
+    "skills",
+    "mcp",
+    "catalog",
+    "package-manager"
+  ]
+}
