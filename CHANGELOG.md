@@ -2,6 +2,17 @@
 
 ## [Unreleased]
 
+## [0.1.18] - 2026-12-31
+
+### Security
+
+- Runs `ahub` 0.15.1: a hook of an extension is never installed without its arguments (`bash` alone runs what the assistant sends it). The next update of a project takes such hooks out.
+
+### Fixed
+
+- Searching goes through the MCP server: the skill says how Antigravity names it, and that its tools are loaded on demand. The assistant did not find them and used `ahub` instead.
+- Commands are run outside the terminal sandbox from the start, with your agreement: it cuts the network, and each one failed after more than a minute before being tried again.
+
 ## [0.1.17] - 2026-12-31
 
 ### Changed
